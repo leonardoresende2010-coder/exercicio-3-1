@@ -9,7 +9,7 @@ Esta segunda versão (**v2**) mantém a estrutura analítica dos cinco eixos obr
 
 ---
 
-### Quadro de Rastreabilidade: Resposta aos Apontamentos da Auditoria
+### Quadro de Rastreabilidade: Resposta aos Apontamentos da Auditoria da v1 (`B_relatorio_auditoria_v1.md`)
 
 | Ponto / Achado da Auditoria | Falha / Divergência Identificada | Decisão | Tratamento na v2 e Localização |
 | --- | --- | --- | --- |

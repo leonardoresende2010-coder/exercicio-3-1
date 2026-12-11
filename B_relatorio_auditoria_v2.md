@@ -1,6 +1,6 @@
 ## Auditoria adversarial da v2  
 **Objeto auditado:** `B_relatorio_assistente_v2.md`  
-**Base de comparação:** falhas apontadas na auditoria anterior da v1 (rastreabilidade da própria v2) + confronto direto com o texto da v1 e com o quadro de correções declarado.  
+**Base de comparação:** falhas apontadas na auditoria anterior da v1 (`B_relatorio_auditoria_v1.md`) + confronto direto com o texto da v1, da v2 e com o quadro de correções declarado.  
 **Critério:** verificação factual, classificatória e estrutural. Sem concessão de benefício da dúvida.
 
 ---
